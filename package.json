@@ -1,0 +1,14 @@
+{
+  "name": "vapi-yoob",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Use Yoob speech-to-text and text-to-speech in Vapi: a custom-transcriber and custom-voice bridge",
+  "license": "MIT",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "ws": "^8.23.1" }
+}
